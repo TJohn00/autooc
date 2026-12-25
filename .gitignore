@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+*.log
+# results, GPU ID and Afterburner backups of this PC
+state/
